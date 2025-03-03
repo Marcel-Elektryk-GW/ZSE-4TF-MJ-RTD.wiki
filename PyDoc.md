@@ -15,6 +15,8 @@ Użycie
 Gdy moduł pydoc jest zarejestrowany jako aplikacja w systemie opercyjnym:
 
 pydoc -w MojaKlasa
+![image](https://github.com/user-attachments/assets/a427ae1a-51d2-448a-a4bb-3ebde959e584)
+
 
 pydoc -w MojModul/MojaKlasa
 
