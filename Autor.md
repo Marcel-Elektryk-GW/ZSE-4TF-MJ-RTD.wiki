@@ -1,1 +1,1 @@
-https://zse-4tf-mj-rtd.readthedocs.io/en/latest/
+Marcel Jaworski https://zse-4tf-mj-rtd.readthedocs.io/en/latest/
